@@ -2,11 +2,9 @@
 Sistema distribuido para la gestión de donaciones, asignación a beneficiarios y logística de entregas, desarrollado en Java para la materia **Diseño de Sistemas** (UTN FRBA).
 
 ## 📄 Documentación:
-- Arquitectura
-- Manual de pruebas
-- Diagramas
-- Despliegue
-- Decisiones
+- [Arquitectura](docs/arquitectura.md)
+- [Despliegue](docs/despliegue.md)
+- [Manual de Pruebas](docs/manualDePruebas.md)
 
 ## 👤 Equipo de Desarrollo:
 - Copa, Rocío Belén
